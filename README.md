@@ -1,7 +1,7 @@
 # joshanderson051.github.io
 
 The GitHub user site for joshanderson051, served at https://joshanderson051.github.io/.
-Its only job is helping Port Solace (formerly Waystation) players move to https://portsolace.com/.
+Its only job is helping Port Solace players (Port Solace is one of the Build the Ages games) move to https://portsolace.com/.
 
 - `index.html` and `404.html` redirect every visitor to https://portsolace.com/.
 - `move/` is the old-address bridge. Saves made before the move live in this origin's
